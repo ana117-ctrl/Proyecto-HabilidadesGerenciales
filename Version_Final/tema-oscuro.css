@@ -1,0 +1,315 @@
+/* Paleta original de SFIT aplicada al rediseño.
+   Esta capa modifica únicamente colores, bordes y sombras. */
+:root {
+  --bg: #071018;
+  --panel: #0d1b25;
+  --paper: #071018;
+  --ink: #e9f1f6;
+  --text: #e9f1f6;
+  --body-ink: #b0c4d0;
+  --muted: #a0b8c6;
+  --cyan: #4cddff;
+  --orange: #fe7659;
+  --rule: #294353;
+  --line: #294353;
+}
+body,
+.station,
+.product-section {
+  background: var(--bg);
+}
+p {
+  color: var(--body-ink);
+}
+em,
+.eyebrow {
+  color: var(--cyan);
+}
+::selection {
+  background: var(--cyan);
+  color: #071018;
+}
+.header {
+  background: #071018f5;
+  border-color: var(--rule);
+}
+.chapter-nav {
+  background: #0b1b27f5;
+  border-color: var(--rule);
+}
+.chapter-nav a,
+.chapter-nav .nav-label {
+  color: #b0c4d0;
+}
+.chapter-nav a[aria-current="location"] {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+.button,
+.product-copy button,
+.hero .button {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  color: #071018;
+}
+.button:hover,
+.product-copy button:hover,
+.hero .button:hover {
+  background: #9decff;
+  border-color: #9decff;
+  color: #071018;
+}
+.back-top {
+  background: #123246;
+  color: var(--cyan);
+  border-color: #426578;
+  box-shadow: 0 6px 20px #0005;
+}
+.section-top > span {
+  color: #a0b8c6;
+}
+.core,
+.value,
+.strategy-card,
+.explore-grid > a,
+.module-card,
+.product-card,
+.contact-panel,
+.support-form {
+  background: #0d2230;
+  border-color: var(--rule);
+  box-shadow: none;
+}
+.core {
+  border-left-color: var(--cyan);
+}
+.core .icon,
+.core small,
+.value span,
+.strategy-card small,
+.explore-grid b {
+  color: var(--cyan);
+}
+.core p,
+.value p,
+.strategy-card p,
+.explore-grid p,
+.module-card p,
+.goal p:last-child,
+.phase .owner,
+.phase p,
+.contact-panel p,
+.product-copy p,
+.product-copy .item-includes,
+.terms-grid p,
+.product-dialog > div > p,
+.support-flow p,
+.support-faq p,
+.support-note {
+  color: var(--body-ink);
+}
+.value small,
+.guide,
+.goal .year,
+.goal .metric,
+.strategy-card .relation,
+.budget span,
+.budget small,
+.product-copy > small,
+.product-price small,
+.product-count {
+  color: #a0b8c6;
+}
+.value:hover,
+.value[aria-expanded="true"] {
+  background: #153246;
+  border-color: var(--cyan);
+}
+.guide {
+  border-color: var(--cyan);
+}
+.goal,
+.action,
+.page-chapter:nth-child(even),
+.support-faq {
+  background: #0b1b27;
+}
+.goal {
+  border: 1px solid var(--rule);
+}
+.goal small,
+.goal .number,
+.execution-step span,
+.phase small,
+.phase .result {
+  color: var(--cyan);
+}
+.phase,
+.timeline,
+.phase .result {
+  border-color: #345367;
+}
+.phase .step {
+  background: #102b3c;
+  border-color: #4cddff80;
+  color: var(--cyan);
+}
+.card-number {
+  color: #7bdcf3;
+}
+.module-note {
+  background: #102938;
+  color: #c4d8e3;
+  border-color: var(--cyan);
+}
+.editorial-image {
+  background: #102938;
+}
+.page-pager {
+  background: #102532;
+}
+.page-pager a {
+  color: var(--cyan);
+}
+.org-toolbar,
+.org-network {
+  background: #0b1b27;
+  border-color: #345367;
+}
+.org-search label,
+.org-node small {
+  color: #a0c5d8;
+}
+.org-search input,
+.org-view-buttons button {
+  background: #102938;
+  color: #e9f1f6;
+  border-color: #426578;
+}
+.org-view-buttons button span {
+  color: var(--cyan);
+}
+.org-node-bar {
+  background: #102532;
+  border-color: #33566c;
+}
+.org-node {
+  color: #e9f1f6;
+}
+.org-node:hover {
+  background: #1a384b;
+}
+.org-node[aria-pressed="true"] {
+  background: #18445a;
+}
+.org-node[aria-pressed="true"] strong {
+  color: var(--cyan);
+}
+.org-node-bar:has(.org-node[aria-pressed="true"]) {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 2px #4cddff18;
+}
+.org-toggle {
+  color: var(--cyan);
+  border-color: #345367;
+}
+.org-direccion > .org-node-bar {
+  border-color: #4cddff60;
+}
+.org-direccion > .org-node-bar .org-node small,
+.org-search-status,
+#org-search-status {
+  color: var(--cyan);
+}
+.catalog-promise {
+  background: #102938;
+  color: #bfd8e4;
+}
+.catalog-promise span:before {
+  color: var(--cyan);
+}
+.product-filters button {
+  background: #0d2230;
+  border-color: #345367;
+  color: #bfd8e4;
+}
+.product-filters button:hover,
+.product-filters button[aria-pressed="true"] {
+  background: #174459;
+  border-color: var(--cyan);
+  color: #b9f3ff;
+}
+.product-card:hover {
+  border-color: #5bcae4;
+  box-shadow: 0 18px 35px #0004;
+}
+.card-conditions summary,
+.card-conditions strong,
+.ask-product {
+  color: #83e4fa;
+}
+.terms-grid article,
+.support-flow article {
+  background: #102735;
+}
+.terms-grid article {
+  border-color: var(--cyan);
+}
+.product-dialog {
+  background: #0d2230;
+  border-color: #426578;
+}
+.product-close,
+.dialog-close {
+  background: #163b4c;
+  color: #e9f1f6;
+  border-color: #5f96ad;
+}
+.contact-panel .contact-address,
+.support-flow span {
+  color: var(--cyan);
+}
+.support-form label {
+  color: #c3dce8;
+}
+.support-form input,
+.support-form textarea,
+.support-form select {
+  background: #071925;
+  border-color: #426578;
+  color: #e9f1f6;
+  color-scheme: dark;
+}
+.support-form input::placeholder,
+.support-form textarea::placeholder {
+  color: #91adbc;
+}
+.support-form input:focus-visible,
+.support-form textarea:focus-visible,
+.support-form select:focus-visible {
+  outline-color: #4cddff80;
+  border-color: var(--cyan);
+}
+.support-result {
+  background: #103837;
+  border-color: #397e73;
+  color: #c6f1e4;
+}
+.support-result h3 {
+  color: #8cebd2;
+}
+.support-result p {
+  color: #b6dfd2;
+}
+.support-faq details {
+  border-color: #345367;
+}
+@media (max-width: 600px) {
+  .org-root > .org-tree-node > .org-children > .org-tree-node {
+    background: #0b1b27;
+  }
+}
+.campus-selectors button[aria-pressed="true"],
+.skip {
+  color: #071018;
+}
