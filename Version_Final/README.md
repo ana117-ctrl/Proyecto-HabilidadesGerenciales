@@ -35,9 +35,13 @@ Los productos son representaciones conceptuales basadas en la película. Precios
 
 ## Validación
 
-Sintaxis JavaScript, navegación local, existencia de imágenes y datos de los diez productos verificados. La revisión visual y las pruebas completas en navegador están pendientes por restricciones del entorno de ejecución.
+Sintaxis JavaScript y seis páginas verificadas en Chrome, en escritorio (1440 px) y móvil (390 px), sin desbordamiento horizontal ni recursos faltantes. Se comprobaron filtros y fichas del catálogo, registro y consulta de folios locales, búsqueda y controles del organigrama, selección del equipo, FODA y menú móvil. Se revisaron las capturas de las páginas modificadas.
 
 Con Node.js y npm disponibles: `npm run check`. Las páginas e imágenes funcionan sin servicios externos.
+
+## Correcciones de noviembre de 2026
+
+Texto más legible, subtítulos en negrita, FODA azul, imágenes adicionales e ingreso directo al contenido en Organización, Forma de trabajar, Compromiso y Productos. Se retiró el enlace de ejecución del pie y se aplicaron las correcciones de texto de Atención al cliente. La incorporación de Baymax al catálogo queda pendiente por indicación del usuario.
 
 ## Créditos
 

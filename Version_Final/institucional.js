@@ -4,7 +4,15 @@
   const page=document.body.dataset.page;
   const moduleIndex={organizacion:0,trabajo:1,compromiso:2}[page];
   const module=C.modules[moduleIndex];
-  $('#institution-chapters').innerHTML=module.chapters.map(ch=>`<section class="page-chapter" id="${ch.id}"><div class="section-top reveal"><p class="eyebrow">${escape(ch.label)}</p></div><div class="section-heading reveal"><h2>${escape(ch.title)}</h2><p>${escape(ch.intro)}</p></div>${ch.tree?'<div id="interactive-org"></div>':''}<div class="module-card-grid">${ch.cards.map(card=>`<article class="module-card reveal"><h3>${escape(card.title)}</h3><p>${escape(card.text)}</p></article>`).join('')}</div>${ch.note?`<p class="module-note">${escape(ch.note)}</p>`:''}</section>`).join('');
+  const chapterImages={
+    'org-areas':['campus.webp','Campus del Instituto Tecnológico de San Fransokyo','Un campus que conecta nuestras capacidades.'],
+    'culture':['hiro.webp','Hiro, integrante del equipo de innovación','La curiosidad impulsa nuevas ideas.'],
+    'communication':['equipo.webp','Equipo de Grandes Héroes reunido','Compartir ideas nos permite avanzar juntos.'],
+    'standards':['baymax.webp','Baymax con su armadura roja','Tecnología al servicio del cuidado y la seguridad.'],
+    'improvement':['campus.webp','Campus tecnológico de San Fransokyo','Observar, aprender y mejorar nuestro entorno.']
+  };
+  function chapterImage(id){const image=chapterImages[id];return image?`<figure class="editorial-image editorial-${id}">${photo('assets/images/'+image[0],image[1])}<figcaption>${escape(image[2])}</figcaption></figure>`:'';}
+  $('#institution-chapters').innerHTML=module.chapters.map((ch,index)=>`<section class="page-chapter" id="${ch.id}"><div class="section-top reveal"><p class="eyebrow">${escape(ch.label)}</p></div><div class="section-heading reveal"><${index===0?'h1':'h2'}>${escape(ch.title)}</${index===0?'h1':'h2'}><p>${escape(ch.intro)}</p></div>${chapterImage(ch.id)}${ch.tree?'<div id="interactive-org"></div>':''}<div class="module-card-grid">${ch.cards.map(card=>`<article class="module-card reveal"><h3>${escape(card.title)}</h3><p>${escape(card.text)}</p></article>`).join('')}</div>${ch.note?`<p class="module-note">${escape(ch.note)}</p>`:''}</section>`).join('');
   if(page==='organizacion'){
     renderOrganigram(module.chapters[0].tree);
     renderTeam();
