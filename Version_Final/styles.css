@@ -12,3 +12,25 @@
 @media(prefers-reduced-motion:reduce){.hero-photo{animation:none;clip-path:none;opacity:1}.photo-scan,.assembly-canvas{display:none}.member,.gallery-item{transform:none}.member img,.gallery-art img{transform:none}.team-banner:hover>img,.hero-photo:hover img{transform:none}}
 
 @media(max-width:700px){.hero{min-height:0}.hero h1{font-size:clamp(39px,11.5vw,60px);letter-spacing:-2px;line-height:1.08}.hero-copy{padding-top:45px}.hero-art{position:relative;top:auto;bottom:auto;right:auto;margin:20px -7% 65px;width:115%;height:300px}.hero-description{margin-bottom:25px}.hero-caption{font-size:6px;letter-spacing:1px}.hero-bottom{font-size:6px}.member[data-member="5"] img{object-position:50% 15%}}
+
+/* Alinea el logo y el texto horizontalmente */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px; /* Espacio entre el logo y el texto */
+  text-decoration: none;
+}
+
+/* Estilo exclusivo para el logo en el encabezado */
+.brand-logo {
+  width: 56px;
+  min-width: 56px;       /* Evita que el contenedor la aplaste horizontalmente */
+  max-width: none;       /* Anula reglas globales de imágenes responsivas */
+  height: auto;          /* Deja que la altura se calcule automáticamente */
+  aspect-ratio: 1 / 1;   /* Garantiza proporción cuadrada (1:1) exacta */
+  border-radius: 50%;
+  object-fit: cover;
+  filter: grayscale(1) sepia(1) saturate(4) hue-rotate(145deg);
+  box-shadow: 0 0 20px #4cddff25;
+  flex-shrink: 0;
+}
